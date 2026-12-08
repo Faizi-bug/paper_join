@@ -333,6 +333,12 @@ export default function App() {
         )}
       </main>
 
+      <footer className="border-t border-[#E4E8DF] px-4 py-5 sm:px-6">
+        <div className="mx-auto max-w-[1160px] text-center text-xs text-[#637267]">
+          Made by Faizi. Because opening five tabs to merge two PDFs is embarrassing.
+        </div>
+      </footer>
+
       <ToastContainer toasts={toasts} onDismiss={dismissToast} />
     </div>
   );
